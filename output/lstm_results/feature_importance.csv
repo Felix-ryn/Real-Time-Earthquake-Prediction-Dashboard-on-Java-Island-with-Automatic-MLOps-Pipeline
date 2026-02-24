@@ -1,0 +1,9 @@
+Feature,Importance
+hour_cos,0.1950198
+Global_Tectonic_Stress,0.16347474
+month_cos,0.14010501
+Magnitudo,0.12018705
+month_sin,0.11976801
+Context_Risk_Pheromone,0.11320392
+hour_sin,0.092486575
+Dist_To_GA_Pred,0.055754803
